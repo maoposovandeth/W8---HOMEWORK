@@ -1,0 +1,25 @@
+import '../../model/profile_tile_model.dart';
+
+-import this into profile.dart. this is where is store the products from the user 
+
+class ProfileApp extends StatelessWidget {
+  const ProfileApp({super.key, required this.profile});
+
+  final ProfileData profile; 
+} 
+-by putting the this.profiles and final ProfileData profile this is where you all the user information are storing or you can say that its where you put all the information in it
+
+
+import '../../model/profile_tile_model.dart';
+
+by import that Because the information is stored in data, the format is in model, and the UI is in screens, importing them into main lets main know where to find everything and connect the data to the screen
+
+
+void main() {
+  runApp(MaterialApp(
+    debugShowCheckedModeBanner: false,
+    home: ProfileApp(profile: ronanProfile),
+  ));
+}
+
+It launches the app with ProfileApp as the home screen and hands ronanProfile's data into it
